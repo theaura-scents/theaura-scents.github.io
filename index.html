@@ -1,0 +1,92 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>L’Aura · Your Aura, Your Identity</title><meta name="description" content="More than a fragrance, it’s a memory that stays forever."><meta property="og:image" content="img/logo.png"><style>html,body{margin:0;min-height:100%;scroll-behavior:smooth}body{background:#120c08}
+.la { --la-ink:#120c08; --la-gold:#c9a06c; --la-dim:#7a5c3c; --la-cream:#fae8d4; --la-mute:#b9a48c; --la-line:#2a1f15; --la-card:#1a120c;
+  background: var(--la-ink); color: var(--la-cream); font-family: "Jost","Helvetica Neue",Arial,sans-serif; font-weight: 300; font-size: 16px; line-height: 1.7; min-height: 100vh; }
+.la-light { --la-ink:#fbf7f2; --la-gold:#a67c48; --la-dim:#caa77d; --la-cream:#20150d; --la-mute:#705e4d; --la-line:#e0d0c0; --la-card:#f3e9dd; }
+.la * { box-sizing: border-box; }
+.la h2, .la h3, .la h4, .la .la-brand, .la .la-sub, .la blockquote { font-family: "Cormorant Garamond","Cormorant",Georgia,serif; font-weight: 400; }
+.la-nav { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 20px; border-bottom:1px solid var(--la-line); }
+.la-brand { color: var(--la-gold); font-size: 26px; letter-spacing: .04em; }
+.la-nav nav { display:flex; gap:18px; }
+.la-nav a { color: var(--la-mute); text-decoration:none; font-size:12px; letter-spacing:.2em; text-transform:uppercase; padding:10px 0; }
+.la-toggle { background:none; border:1px solid var(--la-dim); color:var(--la-gold); border-radius:999px; min-height:44px; padding:0 16px; font:inherit; font-size:12px; letter-spacing:.15em; text-transform:uppercase; cursor:pointer; }
+.la-hero { text-align:center; padding: 48px 20px 64px; background: radial-gradient(ellipse at 50% 30%, rgba(201,160,108,.18), transparent 65%); }
+.la-hero img { width:min(420px,100%); height:auto; border-radius:4px; display:block; margin:0 auto; }
+.la-sub { color: var(--la-gold); font-size: clamp(26px,5vw,40px); font-style: italic; margin: 28px 0 6px; }
+.la-kicker { color: var(--la-mute); max-width: 520px; margin: 0 auto 22px; }
+.la-chip { display:inline-block; border:1px solid var(--la-dim); color: var(--la-gold); padding:4px 16px; font-size:11px; letter-spacing:.3em; text-transform:uppercase; margin:0; }
+.la-sec { max-width: 900px; margin: 0 auto; padding: 56px 22px; border-top: 1px solid var(--la-line); }
+.la-eyebrow { color: var(--la-gold); font-size:12px; letter-spacing:.35em; text-transform:uppercase; margin:0 0 8px; }
+.la h2 { font-size: clamp(30px,6vw,46px); line-height:1.15; margin:0 0 20px; color: var(--la-cream); }
+.la h3 { color: var(--la-gold); font-size: 26px; font-style: italic; margin: 40px 0 14px; }
+.la p { margin: 0 0 16px; }
+.la blockquote { margin: 24px 0; padding: 4px 0 4px 20px; border-left: 2px solid var(--la-gold); font-size: 22px; line-height:1.5; color: var(--la-cream); }
+.la-grid { display:grid; grid-template-columns: 1fr; gap: 16px; }
+.la-scent { background: var(--la-card); border:1px solid var(--la-line); padding: 24px 22px; }
+.la-num { color: var(--la-dim); font-size: 13px; letter-spacing:.3em; }
+.la-scent h4 { font-size: 28px; color: var(--la-gold); margin: 4px 0 2px; }
+.la-tags { color: var(--la-mute); font-size: 12px; letter-spacing:.15em; text-transform:uppercase; }
+.la-scent dl { margin: 12px 0; }
+.la-scent dl div { display:grid; grid-template-columns: 56px 1fr; gap: 12px; padding: 8px 0; border-top: 1px solid var(--la-line); }
+.la-scent dt { color: var(--la-gold); font-size: 11px; letter-spacing:.25em; text-transform:uppercase; padding-top:3px; }
+.la-scent dd { margin:0; }
+.la-desc { color: var(--la-mute); margin: 0 !important; font-size: 15px; }
+.la-foot { text-align:center; padding: 56px 20px 64px; border-top:1px solid var(--la-line); }
+.la-foot .la-brand { font-size: 38px; }
+.la-foot p { margin: 4px 0; color: var(--la-mute); }
+.la-foot .la-make { color: var(--la-gold); font-style: italic; font-size: 22px; font-family: "Cormorant Garamond",Georgia,serif; }
+@media (min-width: 768px) { .la-grid { grid-template-columns: 1fr 1fr; } .la-nav { padding: 18px 40px; } }
+@media (max-width: 420px) { .la-nav nav { gap: 10px; } .la-nav a { letter-spacing: .1em; } }
+.la-pic { display:block; width:100%; max-width:260px; height:auto; margin:0 auto 18px; }
+.la-gal { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:20px; }
+.la-gal img { width:100%; height:auto; display:block; border:1px solid var(--la-line); }
+@media (max-width: 480px) { .la-nav { padding: 10px 12px; gap: 6px; } .la-nav .la-brand { font-size: 22px; } .la-nav nav { gap: 8px; } .la-nav a { font-size: 10px; letter-spacing: .06em; } .la-toggle { padding: 0 10px; font-size: 10px; letter-spacing: .08em; } }</style></head><body><div class="la" id="la"><header class="la-nav">
+            <span class="la-brand">L’Aura</span>
+            <nav><a href="#about">About</a><a href="#bottles">Bottles</a><a href="#scents">Scents</a><a href="#vision">Vision</a></nav>
+            <button type="button" class="la-toggle" id="tg" aria-label="Switch light and dark mode">Light</button>
+        </header>
+        <section class="la-hero">
+            <img src="logo.png" alt="L’Aura logo in gold script">
+            <p class="la-sub">Your Aura, Your Identity.</p>
+            <p class="la-kicker">More than a fragrance, it’s a memory that stays forever.</p>
+            <p class="la-chip">Fragrance brand · Graduation project</p>
+        </section>
+        <section id="about" class="la-sec">
+            <p class="la-eyebrow">About L’Aura</p>
+            <h2>Every person has a unique aura.</h2>
+            <p>L’Aura is a fragrance brand inspired by the beauty of meaningful moments, personal identity, and the memories that make life special.</p>
+            <p>We believe that every person has a unique aura that reflects their personality, emotions, and individuality. Just like every moment carries its own feeling, every fragrance tells a different story and leaves a lasting impression.</p>
+            <p>Our concept is built around the idea that the most beautiful memories are not always created on extraordinary occasions. Sometimes, the simplest moments, a new beginning, a special meeting, or an ordinary day can become unforgettable memories.</p>
+            <blockquote>Our slogan, <strong>“Your Aura, Your Identity,”</strong> reflects our belief that fragrance is more than something you wear; it is a personal expression of who you are and the impression you leave behind.</blockquote>
+            <p>At L’Aura, every scent represents a different personality, mood, and feeling, allowing everyone to find a fragrance that truly reflects their identity.</p>
+        </section>
+        <section id="bottles" class="la-sec">
+            <p class="la-eyebrow">The bottles</p>
+            <h2>Light, mood, memory.</h2>
+            <div class="la-gal">
+                <img src="bottle1.jpg" alt="Pink L’Aura mist bottle with a gold spray cap on a dark glossy table, moonlit window behind" loading="lazy">
+                <img src="bottle2.jpg" alt="Amber L’Aura mist bottle with a gold spray cap on a dark granite table beside a window" loading="lazy">
+            </div>
+        </section>
+        <section id="scents" class="la-sec">
+            <p class="la-eyebrow">The four scents</p>
+            <h2>Four ways to be remembered.</h2>
+            <p>L’Aura introduces four distinctive fragrance identities, divided into two collections: HER and HIS. Each scent is designed to express a unique personality, mood, and character.</p>
+            <h3>Her collection</h3>
+            <div class="la-grid"><article class="la-scent"><img class="la-pic" src="romantic.jpg" alt="L’Aura The Romantic body mist label art" loading="lazy"><span class="la-num">01</span><h4>The Romantic</h4><p class="la-tags">Floral • Fruity • Ambery</p><dl><div><dt>Top</dt><dd>Lychee, Pear & Bergamot</dd></div><div><dt>Heart</dt><dd>Turkish Rose & Incense</dd></div><div><dt>Base</dt><dd>Vanilla, Amber & Woody Notes</dd></div></dl><p class="la-desc">A rich and elegant floral fragrance with a warm, sensual character. It represents femininity, elegance, and romance.</p></article><article class="la-scent"><img class="la-pic" src="sweet.jpg" alt="L’Aura The Sweet Soul body mist label art" loading="lazy"><span class="la-num">02</span><h4>The Sweet Soul</h4><p class="la-tags">Gourmand • Sweet • Creamy</p><dl><div><dt>Top</dt><dd>Caramel & Milk</dd></div><div><dt>Heart</dt><dd>Sugar & White Flowers</dd></div><div><dt>Base</dt><dd>Vanilla, Praline & Musk</dd></div></dl><p class="la-desc">A creamy, sweet, and comforting fragrance with a soft yet irresistible personality. It represents warmth, sweetness, and charm.</p></article></div>
+            <h3>His collection</h3>
+            <div class="la-grid"><article class="la-scent"><img class="la-pic" src="bold.jpg" alt="L’Aura The Bold One body mist label art" loading="lazy"><span class="la-num">03</span><h4>The Bold One</h4><p class="la-tags">Woody • Spicy • Aromatic</p><dl><div><dt>Top</dt><dd>Black Pepper, White Pepper & Bergamot</dd></div><div><dt>Heart</dt><dd>Cedarwood & Sage</dd></div><div><dt>Base</dt><dd>Tonka Bean, Cocoa & Amberwood</dd></div></dl><p class="la-desc">A bold, woody, and spicy fragrance that reflects confidence, strength, and sophistication.</p></article><article class="la-scent"><img class="la-pic" src="charismatic.jpg" alt="L’Aura The Charismatic body mist label art" loading="lazy"><span class="la-num">04</span><h4>The Charismatic</h4><p class="la-tags">Fruity • Sweet • Amber</p><dl><div><dt>Top</dt><dd>Pear, Lavender, Mint & Bergamot</dd></div><div><dt>Heart</dt><dd>Cinnamon, Clary Sage & Caraway</dd></div><div><dt>Base</dt><dd>Vanilla, Amber, Cedarwood & Patchouli</dd></div></dl><p class="la-desc">A warm, sweet, and captivating fragrance with a playful yet confident character. It represents charm, energy, and individuality.</p></article></div>
+        </section>
+        <section id="vision" class="la-sec">
+            <p class="la-eyebrow">Our vision</p>
+            <h2>A scent can become part of a memory.</h2>
+            <p>At L’Aura, we believe that a fragrance can become part of a memory. A scent can take you back to a special day, remind you of someone you love, or bring back a feeling you never want to forget.</p>
+            <p>We aim to create more than fragrances; we create personal experiences that connect scents with emotions, identities, and unforgettable moments.</p>
+            <p>Because every person has a unique aura, every moment has its own story, and every story deserves a fragrance.</p>
+            <blockquote><strong>Because every moment has a feeling, every feeling has a story, and every story deserves to be remembered.</strong></blockquote>
+        </section>
+        <footer class="la-foot">
+            <div class="la-brand">L’Aura</div>
+            <p>Your Aura, Your Identity.</p>
+            <p class="la-make">Make Every Moment a Memory.</p>
+        </footer>
+</div><script>var t=document.getElementById('tg'),l=document.getElementById('la');t.onclick=function(){l.classList.toggle('la-light');t.textContent=l.classList.contains('la-light')?'Dark':'Light'}</script></body></html>
